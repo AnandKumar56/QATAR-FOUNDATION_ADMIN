@@ -4,3 +4,4 @@ Flask-Login
 Werkzeug
 itsdangerous
 gunicorn
+psycopg2-binary
